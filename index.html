@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JAWSHOEAH BBS • Joshua Trimble</title>
+<meta name="description" content="Joshua Trimble's bulletin board: résumé, projects, writing, and contact.">
+<meta name="theme-color" content="#080c10">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="desk">
+  <header class="machine"><span><b class="power"></b> JT-87 TERMINAL</span><span>80 COL / ANSI <span class="machine-sep">|</span> <button id="themeBtn" title="Change display color">DISPLAY: COLOR</button></span></header>
+  <div class="terminal" id="terminal">
+    <div class="topbar"><span>JAWSHOEAH BBS <span class="dim">/ NODE 01</span></span><span class="connected"><b></b> CONNECTED</span></div>
+    <header class="banner">
+      <div class="banner-inner">
+        <div class="logo" aria-hidden="true" id="logo"></div>
+        <div class="banner-side"><span class="block-bbs">BBS</span><span>PERSONAL BOARD</span><span class="dim">EST. IN THE SPIRIT OF '87</span></div>
+      </div>
+      <div class="stripe" aria-hidden="true"></div>
+      <p>JOSHUA TRIMBLE <span class="dim">/</span> SYSTEM OPERATOR <span class="dim">/</span> PENNSYLVANIA, USA</p>
+    </header>
+    <div class="connection"><span><span class="green">CONNECT</span> 2400 BPS <span class="dim">[SIMULATED]</span></span><span>ACCESS: <span class="cyan">GUEST</span></span><span id="clock" aria-label="Current date"></span></div>
+    <div class="board">
+      <aside class="navigation">
+        <div class="panel-head"><span>MAIN MENU</span><span class="dim">[ 01 ]</span></div>
+        <nav aria-label="BBS main menu" id="menu">
+          <button data-page="home"><span class="key">[H]</span><span>Home</span><span class="nav-mark">■</span></button>
+          <button data-page="resume"><span class="key">[R]</span><span>Résumé</span><span class="nav-mark">■</span></button>
+          <button data-page="projects"><span class="key">[P]</span><span>Projects</span><span class="nav-mark">■</span></button>
+          <button data-page="writing"><span class="key">[W]</span><span>Writing</span><span class="nav-mark">■</span></button>
+          <button data-page="interests"><span class="key">[I]</span><span>Interests</span><span class="nav-mark">■</span></button>
+          <button data-page="files"><span class="key">[F]</span><span>File Area</span><span class="nav-mark">■</span></button>
+          <button data-page="contact"><span class="key">[C]</span><span>Contact</span><span class="nav-mark">■</span></button>
+        </nav>
+        <div class="nav-bottom">
+          <span class="dim">SYSTEM COMMANDS</span>
+          <button data-page="help" class="system-key"><span class="key">[?]</span> Help</button>
+          <button data-page="logoff" class="system-key"><span class="key">[Q]</span> Log off</button>
+        </div>
+        <div class="sysop"><span class="dim">SYSOP STATUS</span><span><i></i> AVAILABLE FOR WORK</span><span class="dim">IT / SERVICE MANAGEMENT</span></div>
+      </aside>
+      <main class="content" id="content" aria-live="polite"></main>
+    </div>
+    <div id="terminal-message" role="status"></div>
+    <form class="command" id="command-form">
+      <label for="command">Command <span class="dim">[? for help]</span><span class="prompt">&gt;</span></label>
+      <input id="command" name="command" autocomplete="off" spellcheck="false" aria-label="BBS command" placeholder="Type a letter or command">
+      <button type="submit">ENTER</button>
+    </form>
+    <footer class="terminal-footer"><span>NODE 01 <span class="dim">|</span> GUEST</span><span>SESSION <span id="session">00:00</span></span><span>ANSI / UTF-8 <span class="dim">|</span> <span class="green">ONLINE</span></span></footer>
+  </div>
+  <footer class="desk-footer"><span>© <span id="year"></span> JOSHUA TRIMBLE</span><span>BUILT FOR THE LOVE OF THE BBS ERA.</span></footer>
+</div>
+</body>
+</html>

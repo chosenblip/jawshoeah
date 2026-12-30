@@ -1,0 +1,65 @@
+JOSHUA TRIMBLE
+IT Manager | ServiceNow Business Analyst | Systems Administrator
+trimble@jawshoeah.com
+https://www.linkedin.com/in/joshuatrimble
+
+SUMMARY
+Experienced ServiceNow-based ITIL manager with 20+ years of diverse
+experience leading service management, business analysis, and technical
+operations. Approximately 15 years of ServiceNow experience.
+
+EXPERIENCE
+IT Manager, ServiceNow Management and Support
+Domino's | Jan 2016 - Feb 2026
+- Redesigned the Service Desk and created the Service Management team,
+  hiring and training 16 direct reports.
+- Delivered enterprise-wide ServiceNow processes for IT, HR, Supply
+  Chain, and Finance, increasing efficiency by 42% and reducing costs
+  by $250,000.
+- Designed and implemented CMDB processes in ServiceNow ITSM and ITOM,
+  automating asset discovery and event management.
+- Led business analysis, SDLC and agile delivery.
+- Launched a global intranet and earned a Reppy Award.
+
+Core Applications Engineer
+Domino's | Jan 2015 - Dec 2016
+- Oversaw ServiceNow and Office 365 launches and continuous support.
+- Developed platform code, collaborated with vendors and internal teams,
+  and designed an ITSM framework.
+- Developed ServiceNow training for an infrastructure team of 200+.
+
+Site Reliability Administrator
+Domino's | Jan 2014 - Dec 2015
+- Supported eCommerce site availability, capacity and performance.
+- Performed Linux administration and code releases using Red Hat and Puppet.
+- Built ticketing processes and automations for eCommerce teams.
+
+Systems Administrator
+Diplomat Specialty Pharmacy | Jan 2012 - Dec 2014
+- Supported infrastructure expansion, mixed-platform systems and websites.
+- Deployed ServiceNow with ITIL, ITSM, CMDB and HR case management.
+- Introduced change management, BYOD and disaster recovery SLAs.
+
+IT Coordinator
+Diplomat Specialty Pharmacy | Jan 2011 - Dec 2012
+- Provided technical support, account administration and staff training.
+
+Senior Skilled Computer Technician
+Carman-Ainsworth Community Schools | Jan 2009 - Dec 2011
+- Supported district IT systems, 10+ computer labs and 1,000+ workstations.
+
+EDUCATION
+Information Technology & Philosophy (BA)
+Central Michigan University
+
+CERTIFICATIONS
+ITIL Certification
+Six Sigma Yellow Belt
+
+SKILLS
+ServiceNow, ITSM, CMDB, ITOM, ITAM, ITIL, business analysis,
+technical operations, SDLC, agile, team management, training,
+data discovery, asset management, Linux, Azure, Office 365,
+Active Directory, Puppet, site reliability and event management.
+
+This plain-text résumé is a condensed version for the BBS file area.
